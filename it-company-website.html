@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northbridge IT | Software, Cloud and Support</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f5f8fb; --surface: #ffffff; --text: #102a43; --muted: #52667a;
+    --line: #d5e0ea; --brand: #0b5fff; --on-brand: #ffffff; --ok: #12805c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #0c1a2b; --surface: #132539; --text: #e8f0f8; --muted: #9fb3c8;
+      --line: #27405a; --brand: #6ea0ff; --on-brand: #08182b; --ok: #4fd1a1;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Sora, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { width: min(1080px, 92%); margin: 0 auto; }
+  header { border-bottom: 1px solid var(--line); }
+  nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 0; }
+  nav ul { display: flex; gap: 24px; list-style: none; }
+  nav a:hover { color: var(--brand); }
+  .logo { font-weight: 700; font-size: 1.2rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; letter-spacing: -0.02em; }
+  h2 { font-size: 1.8rem; margin-bottom: 24px; }
+  p { color: var(--muted); }
+  section { padding: 72px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; align-items: center; }
+  .hero p { margin: 18px 0 28px; max-width: 48ch; }
+  .btn { display: inline-block; background: var(--brand); color: var(--on-brand); padding: 12px 24px; border: 0; border-radius: 6px; font: 600 1rem Sora, sans-serif; cursor: pointer; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .panel div { display: flex; justify-content: space-between; padding: 14px 0; border-top: 1px solid var(--line); }
+  .panel span { color: var(--ok); font-weight: 600; }
+  .services article { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; padding: 24px 0; border-top: 1px solid var(--line); }
+  .stats { text-align: center; background: var(--surface); }
+  .stats strong { display: block; font-size: 2rem; color: var(--brand); }
+  form { display: grid; gap: 12px; }
+  input, textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text); font: inherit; }
+  :focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+  footer { border-top: 1px solid var(--line); padding: 24px 0; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#" class="logo">Northbridge IT</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap grid">
+    <div>
+      <h1>IT that keeps your business running</h1>
+      <p>We build software, move you to the cloud and support your team, so you can focus on your customers.</p>
+      <a href="#contact" class="btn">Book a free consultation</a>
+    </div>
+    <div class="panel" aria-label="Sample system status">
+      <h3>System status (sample)</h3>
+      <div>Website <span>● Online</span></div>
+      <div>Cloud servers <span>● Healthy</span></div>
+      <div>Backups <span>● Complete</span></div>
+      <div>Security scan <span>● No threats</span></div>
+    </div>
+  </section>
+
+  <section id="services" class="services wrap">
+    <h2>Our services</h2>
+    <article><h3>Web and app development</h3><p>Websites, mobile apps and business software built around how you work.</p></article>
+    <article><h3>Cloud solutions</h3><p>Migration, hosting and cost control on AWS, Azure or Google Cloud.</p></article>
+    <article><h3>Cybersecurity</h3><p>Security audits, monitoring, backups and staff training.</p></article>
+    <article><h3>IT support</h3><p>Helpdesk and maintenance for your computers, network and servers.</p></article>
+  </section>
+
+  <section id="about" class="stats">
+    <div class="wrap">
+      <h2>About us</h2>
+      <p>A small team of developers and engineers who explain things in plain language. (Replace the sample figures below.)</p>
+      <div class="grid" style="margin-top:32px">
+        <p><strong>120+</strong>Projects delivered</p>
+        <p><strong>40+</strong>Clients</p>
+        <p><strong>8</strong>Years in business</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap grid">
+    <div>
+      <h2>Contact us</h2>
+      <p>Email: hello@example.com<br>Phone: +91 00000 00000<br>Address: Your office address</p>
+    </div>
+    <form id="contactForm">
+      <input type="text" placeholder="Your name" aria-label="Your name" required>
+      <input type="email" placeholder="Your email" aria-label="Your email" required>
+      <textarea rows="4" placeholder="How can we help?" aria-label="Message" required></textarea>
+      <button type="submit" class="btn">Send message</button>
+      <p id="formNote" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Northbridge IT. All rights reserved.</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    // Demo only: connect this to your backend or a form service to receive messages.
+    document.getElementById('formNote').textContent = 'Demo form: your message was not sent.';
+  });
+</script>
+</body>
+</html>
